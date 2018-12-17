@@ -33,10 +33,10 @@ cd -
 
 ```javascript
 const nodem = require('nodem');
-const ydb = new Ydb(); // Only works with YottaDB
+const ydb = new nodem.Ydb(); // Only works with YottaDB
 // or
 const nodem = require('nodem');
-const gtm = new Gtm(); // Works with both YottaDB and GT.M
+const gtm = new nodem.Gtm(); // Works with both YottaDB and GT.M
 // or
 const ydb = require('nodem').Ydb(); // Only works with YottaDB
 // or
