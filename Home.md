@@ -2,13 +2,14 @@
 
 ## A YottaDB and GT.M database driver and language binding for Node.js ##
 
-Version 0.13.0 - 2018 Dec 12
+Version 0.14.2 - 2019 Feb 17
 
 ## Summary ##
 
 Nodem is an open source addon module that integrates [Node.js][] with the
-[YottaDB][] and [GT.M][] implementations of M[UMPS], providing in-process access
-to their database systems and some language features.
+[YottaDB][] and [GT.M][] implementations of MUMPS, providing in-process access
+to their database systems and some language features, as well as networked
+access to their core database APIs.
 
 ## Installation ##
 
