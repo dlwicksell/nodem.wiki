@@ -1,1 +1,1 @@
-Copyright (C) 2012-2019 - Fourth Watch Software LC - David Wicksell <dlw@linux.com>
+Copyright © 2012-2019 - Fourth Watch Software LC - David Wicksell <dlw@linux.com>
